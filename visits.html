@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شاشة الزيارات والتذكيرات — وقاية</title>
+<meta name="description" content="شاشة الزيارات: كل عميل ومعاه ميعاد المعالجة الدورية الجاي، والتذكير اللي بيتبعت قبل الميعاد. بيانات تجريبية ثابتة للعرض.">
+<meta name="theme-color" content="#0d3b3b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d3b3b'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23c9f24c'%3E%D9%88%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">تخطي للمحتوى</a>
+<div class="strip">نموذج بورتفوليو لشركة افتراضية · الأسماء والأرقام والأسعار أمثلة للعرض · مفيش طلبات بتتبعت فعليًا</div>
+
+<header class="hdr">
+  <div class="shell hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">و</span>
+      <span class="brand-txt">وقاية<small>مكافحة حشرات وصحة عامة · المعادي</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="method.html">طريقة العمل</a>
+      <a href="coverage.html">التغطية</a>
+      <a href="photos.html">الصور</a>
+      <a href="ops.html">الطلبات</a>
+      <a href="visits.html" class="on">الزيارات</a>
+    </nav>
+    <a class="btn btn-solid btn-sm hdr-cta" href="quote.html">اطلب معاينة</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="shell page-head">
+    <p class="crumb"><a href="index.html">الرئيسية</a> ← الزيارات والتذكيرات</p>
+    <p class="kicker">النظام · شاشة الزيارات</p>
+    <h1>ميعاد كل عميل الجاي، والتذكير اللي بيتبعت.</h1>
+    <p class="lead">العملاء اللي على برنامج دوري مش محتاجين يتصلوا كل مرة. الشاشة بتوري ميعاد كل واحد، والتذكير بيتحرك لوحده قبل الميعاد. بيانات تجريبية.</p>
+  </section>
+
+  <section class="shell sec">
+    <div class="app">
+      <div class="app-bar">
+        <div class="app-title">الزيارات والتذكيرات <span class="badge">بيانات تجريبية</span></div>
+        <div class="app-sub">الأربع ١٦ ديسمبر · ٥ عملاء على برنامج دوري</div>
+      </div>
+      <div class="stats">
+        <div><b>١٤</b><span>زيارة الشهر</span></div>
+        <div><b>٣</b><span>تذكيرات اتبعتت النهاردة</span></div>
+        <div class="warn"><b>١</b><span>زيارة متأخرة</span></div>
+        <div><b>٥</b><span>عملاء برنامج</span></div>
+      </div>
+      <div class="filters" role="group" aria-label="فلترة الزيارات">
+        <button type="button" class="chip on" data-filter="all" data-list="#visitList" aria-pressed="true">الكل ٦</button>
+        <button type="button" class="chip" data-filter="late" data-list="#visitList" aria-pressed="false">متأخر ١</button>
+        <button type="button" class="chip" data-filter="soon" data-list="#visitList" aria-pressed="false">قريب ٣</button>
+        <button type="button" class="chip" data-filter="ok" data-list="#visitList" aria-pressed="false">مجدول ٢</button>
+      </div>
+      <ul class="visits" id="visitList">
+        <li class="visit" data-status="late">
+          <div class="visit-top"><b>فيلا — دجلة</b><span class="due due-late">متأخر يومين</span></div>
+          <p class="visit-meta">مكافحة قوارض · برنامج كل ٣ شهور · كان ١٤ ديسمبر</p>
+          <p class="visit-foot"><span class="queued">محتاج مكالمة</span><span>آخر زيارة: ١٤ سبتمبر</span><span>الملف: عميل من ٢٠٢٤</span></p>
+        </li>
+        <li class="visit" data-status="soon">
+          <div class="visit-top"><b>كافيه الصفا — المعادي</b><span class="due due-soon">النهاردة ١١ ص</span></div>
+          <p class="visit-meta">تطهير شهري · مطبخ ومعدات · بعد الإغلاق</p>
+          <p class="visit-foot"><span class="sent">تأكيد اتبعت ٩:٠٠ ص</span><span>آخر زيارة: ١٦ نوفمبر</span></p>
+        </li>
+        <li class="visit" data-status="soon">
+          <div class="visit-top"><b>مطعم النخيل — زهراء المعادي</b><span class="due due-soon">بعد يومين</span></div>
+          <p class="visit-meta">معالجة دورية · مطبخ ومخزن · ١٨ ديسمبر ١١ ص</p>
+          <p class="visit-foot"><span class="sent">تذكير اتبعت امبارح</span><span>مستندات التفتيش جاهزة</span></p>
+        </li>
+        <li class="visit" data-status="soon">
+          <div class="visit-top"><b>عيادة — دار السلام</b><span class="due due-soon">بعد ٣ أيام</span></div>
+          <p class="visit-meta">تطهير · ١٩ ديسمبر ٢ م</p>
+          <p class="visit-foot"><span class="sent">تذكير اتبعت النهاردة</span><span>آخر زيارة: ١٩ نوفمبر</span></p>
+        </li>
+        <li class="visit" data-status="ok">
+          <div class="visit-top"><b>عمارة ٧ شارع ٧٧ — المعادي</b><span class="due due-ok">بعد ٦ أيام</span></div>
+          <p class="visit-meta">خزان أرضي وعلوي · ٢٢ ديسمبر ١٠ ص</p>
+          <p class="visit-foot"><span class="queued">تذكير مجدول ٢٠ ديسمبر</span><span>محتاج وصول للسطح</span></p>
+        </li>
+        <li class="visit" data-status="ok">
+          <div class="visit-top"><b>صيدلية النور — دار السلام</b><span class="due due-ok">بعد ٩ أيام</span></div>
+          <p class="visit-meta">مكافحة حشرات · ٢٥ ديسمبر ٩ ص</p>
+          <p class="visit-foot"><span class="queued">تذكير مجدول ٢٣ ديسمبر</span><span>مادة مسموحة جنب الأدوية</span></p>
+        </li>
+      </ul>
+    </div>
+    <p class="tiny">الأسماء والتواريخ في الشاشة دي مكتوبة للعرض، والشاشة مش متصلة بأي قاعدة بيانات.</p>
+  </section>
+
+  <section class="sec sec-tint">
+    <div class="shell two-col">
+      <div class="panel">
+        <h3>التذكير اللي بيتبعت</h3>
+        <p class="msg-mini">مساء الخير أستاذ محمود، ميعاد الزيارة الدورية لمطعم النخيل يوم ١٨ ديسمبر الساعة ١١ الصبح. لو الميعاد مناسب ابعت "تمام"، ولو محتاج تغييره قول لنا الوقت اللي يناسبك.</p>
+        <ul>
+          <li>بيتبعت واتساب من رقم الشركة، ومن نفس المحادثة اللي العميل اتعامل فيها قبل كده.</li>
+          <li>تذكير أول قبل الميعاد بـ ٤٨ ساعة، وتأكيد تاني قبل ٣ ساعات.</li>
+          <li>لو مفيش رد خلال ٢٤ ساعة، الزيارة بتتحوّل مكالمة وتظهر في شاشة الطلبات.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>إعدادات البرنامج</h3>
+        <ul>
+          <li>كل عميل عنده تكرار: شهري، كل ٣ شهور، أو كل ٦ شهور حسب نوع الخدمة.</li>
+          <li>الزيارة الجاية بتتحدد لوحدها بعد ما الفني يقفل الزيارة الحالية.</li>
+          <li>العميل اللي بيأجل مرتين ورا بعض بيتعلّم "محتاج متابعة" ويظهر للمسؤول.</li>
+          <li>التقرير بيتسلّم في نفس اليوم، والتذكير الجاي بيتبني على تاريخ الزيارة الفعلية مش المخططة.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec shell">
+    <div class="band">
+      <div>
+        <h2>شوف الطلبات الداخلة كمان.</h2>
+        <p>كل طلب جديد بحالته، ومين مسؤول عنه، والمتأخر منها فوق.</p>
+      </div>
+      <a class="btn btn-lime" href="ops.html">شاشة الطلبات</a>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="shell ftr-in">
+    <div>
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">و</span><span class="brand-txt">وقاية<small>المعادي · القاهرة</small></span></a>
+      <p class="ftr-note">تصميم تجريبي (بورتفوليو). اسم الشركة والأرقام والأسعار والمناطق والبيانات أمثلة للعرض، ومفيش طلبات أو معاينات بتتبعت فعليًا. أرقام التراخيص والسجل التجاري بتتكتب من الشركة نفسها.</p>
+    </div>
+    <nav aria-label="روابط الفوتر">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="method.html">طريقة العمل</a>
+      <a href="coverage.html">التغطية</a>
+      <a href="photos.html">الصور</a>
+      <a href="ops.html">الطلبات</a>
+      <a href="visits.html">الزيارات</a>
+      <a href="quote.html">اطلب معاينة</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=2" defer></script>
+</body>
+</html>

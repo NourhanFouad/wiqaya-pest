@@ -27,6 +27,32 @@
     });
   }
 
+  /* فلاتر شاشات النظام */
+  var fbtns = document.querySelectorAll("[data-filter]");
+  if (fbtns.length) {
+    Array.prototype.forEach.call(fbtns, function (btn) {
+      btn.addEventListener("click", function () {
+        var list = document.querySelector(btn.getAttribute("data-list"));
+        var val = btn.getAttribute("data-filter");
+        if (!list) return;
+        Array.prototype.forEach.call(fbtns, function (b) {
+          var same = b.getAttribute("data-list") === btn.getAttribute("data-list");
+          if (!same) return;
+          b.classList.toggle("on", b === btn);
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        var shown = 0;
+        Array.prototype.forEach.call(list.querySelectorAll("[data-status]"), function (row) {
+          var show = val === "all" || row.getAttribute("data-status") === val;
+          row.hidden = !show;
+          if (show) shown++;
+        });
+        var counter = document.querySelector(btn.getAttribute("data-count"));
+        if (counter) counter.textContent = shown;
+      });
+    });
+  }
+
   var form = document.getElementById("qForm");
   var out = document.getElementById("out");
   var msgEl = document.getElementById("msg");
@@ -111,4 +137,5 @@
       } else { fallback(text); }
     });
   }
+
 })();
