@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اطلب معاينة — وقاية</title>
+<meta name="description" content="اكتب نوع المكان والمنطقة والخدمة، والموقع بيجهّز رسالة واتساب كاملة بطلب المعاينة.">
+<meta name="theme-color" content="#0d3b3b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d3b3b'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23c9f24c'%3E%D9%88%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">تخطي للمحتوى</a>
+<div class="strip">نموذج بورتفوليو لشركة افتراضية · الأسماء والأرقام والأسعار أمثلة للعرض · مفيش طلبات بتتبعت فعليًا</div>
+
+<header class="hdr">
+  <div class="shell hdr-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">و</span>
+      <span class="brand-txt">وقاية<small>مكافحة حشرات وصحة عامة · المعادي</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="صفحات الموقع">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="method.html">طريقة العمل</a>
+      <a href="coverage.html">التغطية</a>
+      <a href="photos.html">صور حقيقية</a>
+    </nav>
+    <a class="btn btn-solid btn-sm hdr-cta" href="quote.html">اطلب معاينة</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="shell page-head">
+    <p class="crumb"><a href="index.html">الرئيسية</a> ← اطلب معاينة</p>
+    <p class="kicker">المعاينة</p>
+    <h1>ابعت تفاصيل المكان، وبنرد بموعد.</h1>
+    <p class="lead">املا الخانات، والموقع بيجهّز رسالة واتساب فيها نوع المكان والمنطقة والخدمة. تبعتها بضغطة، وبنرد بميعاد معاينة وسعر تقديري.</p>
+  </section>
+
+  <section class="shell sec">
+    <div class="quote">
+      <form class="form" id="qForm" novalidate>
+        <div class="field field-wide">
+          <label for="place">اسم المكان أو العنوان</label>
+          <input id="place" name="place" type="text" autocomplete="street-address" placeholder="مثال: عمارة ١٢ شارع ٧٧، المعادي" required>
+          <p class="err" data-err="place"></p>
+        </div>
+        <div class="field">
+          <label for="type">نوع المكان</label>
+          <select id="type" name="type" required>
+            <option value="">اختار النوع</option>
+            <option>شقة سكنية</option>
+            <option>فيلا أو دوبلكس</option>
+            <option>محل أو مكتب</option>
+            <option>مخزن</option>
+            <option>مطعم أو كافيه</option>
+            <option>مخبز أو مصنع غذائي</option>
+            <option>عيادة أو صيدلية</option>
+            <option>عمارة كاملة</option>
+          </select>
+          <p class="err" data-err="type"></p>
+        </div>
+        <div class="field">
+          <label for="service">الخدمة المطلوبة</label>
+          <select id="service" name="service" required>
+            <option value="">اختار الخدمة</option>
+            <option>مكافحة حشرات</option>
+            <option>مكافحة قوارض (فئران)</option>
+            <option>بق الفراش</option>
+            <option>نمل أبيض (أرضة)</option>
+            <option>تطهير وتعقيم</option>
+            <option>تنظيف وتعقيم خزان مياه</option>
+            <option>أكتر من خدمة</option>
+            <option>مش متأكد، محتاج معاينة الأول</option>
+          </select>
+          <p class="err" data-err="service"></p>
+        </div>
+        <div class="field">
+          <label for="area">المنطقة</label>
+          <select id="area" name="area" required>
+            <option value="">اختار المنطقة</option>
+            <option>المعادي</option>
+            <option>دار السلام</option>
+            <option>مصر القديمة أو وسط البلد</option>
+            <option>مصر الجديدة أو مدينة نصر</option>
+            <option>الزمالك أو المهندسين أو الدقي</option>
+            <option>الهرم أو فيصل</option>
+            <option>٦ أكتوبر أو الشيخ زايد</option>
+            <option>القاهرة الجديدة أو مدينتي</option>
+            <option>حلوان أو المعصرة</option>
+            <option>شبرا أو روض الفرج</option>
+            <option>منطقة تانية</option>
+          </select>
+          <p class="err" data-err="area"></p>
+        </div>
+        <div class="field">
+          <label for="size">المساحة التقديرية <span class="opt">(اختياري)</span></label>
+          <select id="size" name="size">
+            <option value="">لسه مش عارف</option>
+            <option>أقل من ١٠٠ متر</option>
+            <option>١٠٠ – ٢٠٠ متر</option>
+            <option>٢٠٠ – ٤٠٠ متر</option>
+            <option>أكتر من ٤٠٠ متر</option>
+            <option>عمارة كاملة</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="name">اسمك</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: محمود عبد الله" required>
+          <p class="err" data-err="name"></p>
+        </div>
+        <div class="field">
+          <label for="phone">رقم الموبايل</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" required>
+          <p class="err" data-err="phone"></p>
+        </div>
+        <div class="field field-wide">
+          <label for="notes">تفاصيل تساعدنا <span class="opt">(اختياري)</span></label>
+          <textarea id="notes" name="notes" rows="3" placeholder="مثال: صراصير في المطبخ من شهر، عالجت بعلبة رش من الصيدلية ورجعت. عندي طفل سنة وقطة."></textarea>
+        </div>
+        <div class="field field-wide">
+          <button class="btn btn-solid btn-full" type="submit">جهّز رسالة الواتساب</button>
+          <p class="tiny">الزرار بيجهّز نص الرسالة بس. النموذج ده مش بيبعت حاجة للسيرفر ولا لأي رقم.</p>
+        </div>
+      </form>
+
+      <aside class="side">
+        <div class="box">
+          <h3>بعد ما تبعت</h3>
+          <ul>
+            <li>بنرد على الرسالة ونحدد ميعاد معاينة، وبنقولك مين الفني اللي جاي.</li>
+            <li>المعاينة بتحصل، وبيتكتب عرض بالسعر والخطة وفترة المتابعة.</li>
+            <li>بتوافق على العرض، وبنحدد ميعاد التنفيذ.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>محتاج تعرف</h3>
+          <ul>
+            <li>المعاينة قبل أي سعر نهائي، ومفيش سعر على التليفون من غيرها.</li>
+            <li>لو المكان بره نطاق التغطية، رسوم الانتقال بتتقال قبل الحجز.</li>
+            <li>الإلغاء أو التأجيل قبل ٢٤ ساعة من غير رسوم.</li>
+            <li>قول لنا لو في أطفال أو حيوانات أو حمل أو حساسية، عشان المادة تتختار على الأساس ده.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="out" id="out" hidden>
+        <div class="out-head">
+          <h3>الرسالة جاهزة</h3>
+          <div class="out-acts">
+            <a class="btn btn-lime btn-sm" id="waBtn" href="https://wa.me/" target="_blank" rel="noopener">ابعتها على واتساب</a>
+            <button class="btn btn-line btn-sm" type="button" id="copyBtn">انسخ الرسالة</button>
+          </div>
+        </div>
+        <pre class="msg" id="msg" dir="rtl"></pre>
+        <p class="tiny">في النسخة الحقيقية، الزرار بيفتح واتساب الشركة على رقمها والرسالة بتكون مكتوبة جاهزة. هنا الرقم مش موجود لأن الشركة نموذج.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="shell ftr-in">
+    <div>
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">و</span><span class="brand-txt">وقاية<small>المعادي · القاهرة</small></span></a>
+      <p class="ftr-note">تصميم تجريبي (بورتفوليو). اسم الشركة والأرقام والأسعار والمناطق أمثلة للعرض، ومفيش طلبات أو معاينات بتتبعت فعليًا. أرقام التراخيص والسجل التجاري بتتكتب من الشركة نفسها.</p>
+    </div>
+    <nav aria-label="روابط الفوتر">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="method.html">طريقة العمل</a>
+      <a href="coverage.html">التغطية</a>
+      <a href="photos.html">صور حقيقية</a>
+      <a href="quote.html">اطلب معاينة</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=1" defer></script>
+</body>
+</html>
