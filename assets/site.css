@@ -33,9 +33,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .skip{position:absolute;inset-inline-start:12px;top:8px;z-index:60;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:6px}
 :focus-visible{outline:3px solid var(--lime-d);outline-offset:2px}
 
-/* شريط النموذج */
-.strip{background:var(--deep-2);color:#dfe9e2;font-size:11.5px;text-align:center;padding:7px 14px;letter-spacing:.2px;line-height:1.5}
-
 /* الهيدر */
 .hdr{position:sticky;top:0;z-index:50;background:rgba(241,244,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-2)}
 .hdr-in{display:flex;align-items:center;gap:12px;min-height:60px}
@@ -74,7 +71,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero{background:var(--deep);color:#eef4ec;padding:34px 0 0;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset-inline-start:-60px;bottom:-80px;width:220px;height:220px;border-radius:50%;background:rgba(201,242,76,.08)}
 .hero .shell{position:relative;z-index:1;display:grid;gap:26px;padding-bottom:32px}
-.kicker{font-size:11.5px;letter-spacing:1.6px;color:var(--lime-d);font-weight:700;margin-bottom:12px}
 .hero h1{font-size:clamp(26px,6.9vw,50px);font-weight:800;line-height:1.28;letter-spacing:-.2px}
 .hero .lead{margin-top:16px;font-size:15.5px;color:#c9d6cd;max-width:44ch;line-height:1.85}
 .hero-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
@@ -103,7 +99,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .sec-head h2{font-size:clamp(23px,6vw,34px);font-weight:800;line-height:1.35}
 .sub{margin-top:10px;color:var(--ink-2);font-size:14.5px}
 .sec-deep .sub{color:#bfcfc4}
-.sec-deep .kicker{color:var(--lime-d)}
 .page-head{padding-top:30px;padding-bottom:4px}
 .crumb{font-size:12px;color:var(--muted);margin-bottom:10px}
 .crumb a{color:var(--deep);border-bottom:1px solid var(--line-2)}
@@ -217,7 +212,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .ftr .brand-txt{color:#f0f6ea}
 .ftr .brand-txt small{color:#8ea396}
 .ftr .mark{background:rgba(255,255,255,.08);color:var(--lime)}
-.ftr-note{font-size:12px;color:#8ea396;margin-top:12px;line-height:1.75;max-width:46ch}
 .ftr nav{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px}
 .ftr nav a{color:#c6d4c9;border-bottom:1px solid rgba(198,212,201,.25);padding-bottom:2px}
 .ftr nav a:hover{color:var(--lime)}
